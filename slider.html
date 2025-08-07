@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="slider.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="slider-container">
+        <div class="slider">
+            <div class="slide current">
+                <img src="D:\projects\nature.jpg" alt="Nature">
+                <div class="venu" style="color:red">Nature</div>
+            </div>
+            <div class="slide">
+                <img src="D:\projects\city.jpg" alt="City">
+                <div class="venu" style="color:green">City</div>
+            </div>
+            <div class="slide">
+                <img src="D:\projects\animal.jpg" alt="animal">
+                <div class="venu" style="color:blue">animal</div>
+            </div>
+            <div class="slide">
+                <img src="D:\projects\car.jpg" alt="vehicle">
+                <div class="venu" style="color:aqua">vehicle</div>
+            </div>
+            <div class="slide">
+                <img src="D:\projects\beach.jpg" alt="beach">
+                <div class="venu" style="color:black">beach</div>
+            </div>
+        </div>
+        
+        <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+        
+        <div class="navigation">
+            <button class="auto-play" onclick="toggleAutoPlay()">
+                <i class="fas fa-play"></i>
+            </button>
+            <div class="dots"></div>
+        </div>
+    </div>
+
+    <script src="slider.js"></script>
+</body>
+</html>
